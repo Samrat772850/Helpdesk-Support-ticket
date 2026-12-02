@@ -1,0 +1,6 @@
+##Frontend
+cd "D:\Helpdesk light\Helpdesk light\frontend"
+npm.cmd run dev
+
+##Backend
+npm.cmd run start:dev
